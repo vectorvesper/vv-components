@@ -6732,6 +6732,111 @@
       "draft": false
     },
     {
+      "slug": "keyring",
+      "name": "Keyring",
+      "title": "Keyring",
+      "description": "",
+      "version": "1.0.0",
+      "tier": "pro",
+      "category": "story",
+      "type": "vv:component",
+      "frameworks": [
+        "next",
+        "vite"
+      ],
+      "files": [
+        {
+          "path": "packages/components/keyring/index.ts",
+          "target": "keyring/index.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/index.d.ts",
+          "target": "keyring/index.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/keyring/Keyring.tsx",
+          "target": "keyring/Keyring.tsx",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/Keyring.d.ts",
+          "target": "keyring/Keyring.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/keyring/Words.tsx",
+          "target": "keyring/Words.tsx",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/Words.d.ts",
+          "target": "keyring/Words.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/keyring/hook.ts",
+          "target": "keyring/hook.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/hook.d.ts",
+          "target": "keyring/hook.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/keyring/moves.ts",
+          "target": "keyring/moves.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/moves.d.ts",
+          "target": "keyring/moves.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/keyring/scene.ts",
+          "target": "keyring/scene.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/scene.d.ts",
+          "target": "keyring/scene.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/keyring/tag.ts",
+          "target": "keyring/tag.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/keyring/tag.d.ts",
+          "target": "keyring/tag.d.ts",
+          "type": "types"
+        }
+      ],
+      "dependencies": [
+        "@vectorvesper/motion",
+        "three"
+      ],
+      "devDependencies": [],
+      "registryDependencies": [],
+      "requiresClient": true,
+      "supportsReducedMotion": true,
+      "usesWebGL": true,
+      "usesPointer": true,
+      "usesScroll": true,
+      "fallbacks": [],
+      "recipes": [],
+      "docsUrl": "https://vectorvesper.dev/components/keyring",
+      "previewUrl": "https://vectorvesper.dev/components/keyring",
+      "entry": "keyring/index.ts",
+      "exportName": "Keyring",
+      "usesTailwind": false,
+      "draft": false
+    },
+    {
       "slug": "lookbook",
       "name": "Lookbook",
       "title": "Lookbook",
@@ -7124,6 +7229,111 @@
       "previewUrl": "https://vectorvesper.dev/components/moss",
       "entry": "moss/index.ts",
       "exportName": "Moss",
+      "usesTailwind": false,
+      "draft": false
+    },
+    {
+      "slug": "off-the-reel",
+      "name": "Off the Reel",
+      "title": "Off the Reel",
+      "description": "",
+      "version": "1.0.0",
+      "tier": "pro",
+      "category": "story",
+      "type": "vv:component",
+      "frameworks": [
+        "next",
+        "vite"
+      ],
+      "files": [
+        {
+          "path": "packages/components/off-the-reel/index.ts",
+          "target": "off-the-reel/index.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/index.d.ts",
+          "target": "off-the-reel/index.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/off-the-reel/OffTheReel.tsx",
+          "target": "off-the-reel/OffTheReel.tsx",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/OffTheReel.d.ts",
+          "target": "off-the-reel/OffTheReel.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/off-the-reel/Words.tsx",
+          "target": "off-the-reel/Words.tsx",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/Words.d.ts",
+          "target": "off-the-reel/Words.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/off-the-reel/player.ts",
+          "target": "off-the-reel/player.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/player.d.ts",
+          "target": "off-the-reel/player.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/off-the-reel/reel.ts",
+          "target": "off-the-reel/reel.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/reel.d.ts",
+          "target": "off-the-reel/reel.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/off-the-reel/scene.ts",
+          "target": "off-the-reel/scene.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/scene.d.ts",
+          "target": "off-the-reel/scene.d.ts",
+          "type": "types"
+        },
+        {
+          "path": "packages/components/off-the-reel/shader.ts",
+          "target": "off-the-reel/shader.ts",
+          "type": "component"
+        },
+        {
+          "path": "packages/components/off-the-reel/shader.d.ts",
+          "target": "off-the-reel/shader.d.ts",
+          "type": "types"
+        }
+      ],
+      "dependencies": [
+        "@vectorvesper/motion",
+        "three"
+      ],
+      "devDependencies": [],
+      "registryDependencies": [],
+      "requiresClient": true,
+      "supportsReducedMotion": true,
+      "usesWebGL": true,
+      "usesPointer": true,
+      "usesScroll": true,
+      "fallbacks": [],
+      "recipes": [],
+      "docsUrl": "https://vectorvesper.dev/components/off-the-reel",
+      "previewUrl": "https://vectorvesper.dev/components/off-the-reel",
+      "entry": "off-the-reel/index.ts",
+      "exportName": "OffTheReel",
       "usesTailwind": false,
       "draft": false
     },
@@ -9970,7 +10180,7 @@
       "name": "The Deal",
       "title": "The Deal",
       "description": "",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tier": "pro",
       "category": "story",
       "type": "vv:component",
